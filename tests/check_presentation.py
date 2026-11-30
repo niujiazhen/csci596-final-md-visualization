@@ -47,7 +47,7 @@ def main():
     assert 'Presentation: November 30, 2026' in readme
     assert 'Instructor approval of the topic and classroom presentation are still pending' not in readme
     result = {
-        'checked_on_client_date': '2026-11-19',
+        'checked_on_client_date': '2026-11-30',
         'relative_links_checked': checked_links,
         'speech_word_count': words,
         'estimated_seconds_at_125_wpm': round(words/125*60,1),

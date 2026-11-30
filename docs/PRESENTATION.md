@@ -20,14 +20,25 @@ The result is a clearer visualization without changing the simulated motion.
 
 ## Repository navigation
 
+Open [the presentation section](https://github.com/niujiazhen/csci596-final-md-visualization#presentation) before speaking. It skips the file listing. Keep the technical documentation collapsed.
+
 | Time | Show | Say |
 | --- | --- | --- |
-| 0–12 seconds | README title and main image | Name, goal and original limitation |
-| 12–35 seconds | Three-image comparison in README | Fixed colors, highlighted particle and boundary-aware trail |
-| 35–55 seconds | README verification paragraph | Original-reference comparison and unchanged results |
-| 55–60 seconds | Remain on README | One-sentence conclusion |
+| 0–16 seconds | **1. Problem** | Introduce yourself and explain the limitation of identical colors. |
+| 16–37 seconds | **2. Method**, the two comparison images and three bullets | Point to speed colors, the white halo/trail, then explain periodic gaps. |
+| 37–54 seconds | **3. Validation**, two-row results table | Explain the original-reference comparison after 3,000 steps. |
+| 54–60 seconds | The bold **Takeaway** immediately below the table | Finish with the clearer-visualization conclusion. |
 
-At approximately 125–140 words per minute, the script should fit about one minute; verify with an actual rehearsal. If you run over, omit “The screenshots compare both features at the same simulation step.” Do not spend the slot installing, launching or browsing source code.
+Only scroll downward. Do not open the technical documentation during the one-minute talk. The main comparison now uses two native screenshots at **step 3000**; the archived three-image technical comparison remains at step 1600.
+
+### 中文逐段解释
+
+1. **问题**：原来所有球颜色一样，不容易区分快慢或跟踪个体。
+2. **方法**：左图是统一颜色，右图增加速度着色与白线。蓝慢、红快；白圈标出粒子 0，白线保留最近路径。周期边界处断线，避免误导。
+3. **验证**：与原始程序对照，3,000 步后的全部粒子位置、速度一致，3,001 个能量采样一致。
+4. **结论**：更容易观察运动，同时保持模拟结果。
+
+The 114-word script should take about 55 seconds at 125 words per minute. If necessary, omit “The screenshots compare both features at the same simulation step.” Actual pace should be checked aloud.
 
 ## Short answers for questions
 
@@ -40,6 +51,6 @@ At approximately 125–140 words per minute, the script should fit about one min
 | Why is the half-box test valid? | Samples are one integration step apart, and the program checks that true per-step displacement is below half a box length on every axis. |
 | Why only one particle and 1,000 points? | It keeps the view readable and bounds storage. It shows recent history, not a diffusion measurement. |
 | How was correctness checked? | Final positions and velocities of all 108 particles match an independent driver of the original integrator after 3,000 steps. All 3,001 energy samples also match. |
-| Are the three screenshots different simulations? | No, they are native OpenGL captures of the same step, 1600, with different display settings. |
+| Are the three screenshots different simulations? | No, they are native OpenGL captures of the same step, 3000, with different display settings. The technical documentation also retains a step-1600 comparison. |
 | Is this faster? | No speedup is claimed. The contribution is visualization and validated observation. |
 | What remains before the final deadline? | Incorporate presentation feedback, finalize the repository, and submit its URL by December 11. |

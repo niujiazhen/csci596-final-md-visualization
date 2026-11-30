@@ -1,16 +1,43 @@
+<a id="presentation"></a>
+
 # Particle Speeds and Trajectories in Molecular Dynamics
 
-CSCI 596 Final Project | Fall 2026 | Jiazhen Niu | Individual project
+**Jiazhen Niu · CSCI 596 · Individual project**  
+**Presentation: November 30, 2026**
 
-**Presentation: November 30, 2026.** Topic approved by Professor Aiichiro Nakano. [One-minute speaking script](docs/PRESENTATION.md) · [Report](docs/REPORT.md) · [Verification](output/verification.json)
+## 1. Problem — make motion easier to see
 
-**只有两小时准备？** 按这份[两小时汇报准备清单](docs/TWO_HOUR_PREP_ZH.md)操作即可，包含必须理解的内容、英文备用短稿、五个必答问题和当日操作。
+The original molecular-dynamics viewer uses identical colors. Particle speeds and individual paths are difficult to see.
 
-An extension of a course C/OpenGL molecular-dynamics viewer: fixed-scale speed colors reveal fast and slow particles, and a periodic-boundary-aware trail shows the recent path of atom 0.
+## 2. Method — colors, a trail, and correct boundaries
 
-![Speed colors and the recent trajectory of atom 0](output/demo_trail.png)
+**The same simulation state: 108 particles, step 3000. Only the display changes.**
 
-**Status:** implemented and locally verified; topic approved. Classroom presentation and final submission are upcoming. The project does not claim new molecular-dynamics physics or improved simulation performance.
+| Original viewer: uniform colors | Extended viewer: speed colors + particle trail |
+| :---: | :---: |
+| ![Original viewer with uniform colors at step 3000](output/presentation_uniform.png) | ![Extended viewer with speed colors and a white particle trail at step 3000](output/presentation_trail.png) |
+
+- **Speed colors:** blue = slower, red = faster. A fixed 0–4 scale keeps color meaning consistent; speeds above 4 are red. Color represents speed, not individual temperature.
+- **White trail:** the halo marks atom 0; the white line shows its most recent 1,000 sampled positions.
+- **Periodic boundaries:** a particle leaving one face returns at the opposite face. Split the trail at crossings to avoid a false line through the box.
+
+## 3. Validation — preserve the simulated motion
+
+| Check against the original simulation | Result |
+| --- | --- |
+| Positions and velocities of all **108 particles**, after **3,000 steps** | **Identical final-state output** |
+| All **3,001 energy samples**, including the initial state | **Identical output** |
+
+These results apply to the supplied default case. [Verification data](output/verification.json) · [Full report](docs/REPORT.md)
+
+**Takeaway: a clearer view of particle motion, without changing the simulated motion.**
+
+The force model, integrator and base viewer are inherited from the course and AS07. This project adds visualization and validation; no speedup is claimed. [Sources and contributions](docs/SOURCES.md)
+
+---
+
+<details>
+<summary><strong>Technical documentation — build, controls, reproduction and report</strong></summary>
 
 ## What is new?
 
@@ -108,3 +135,16 @@ The original eight-field input format is retained, with whitespace-separated val
 - [Sources and contribution boundaries](docs/SOURCES.md): original course sources, AS07 work and new code.
 
 This repository contains inherited instructional code, attributed in [Sources](docs/SOURCES.md). No license for that code has been established, so no blanket open-source license is asserted.
+
+
+</details>
+
+<details>
+<summary><strong>Presenter notes / 中文讲解与练习</strong></summary>
+
+- [One-minute English script and Chinese explanation](docs/PRESENTATION.md)
+- [两小时准备清单](docs/TWO_HOUR_PREP_ZH.md)
+- [中文入门指南](docs/START_HERE_ZH.md)
+- [汇报练习清单](docs/REHEARSAL_ZH.md)
+
+</details>
