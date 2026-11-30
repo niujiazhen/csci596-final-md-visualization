@@ -4,7 +4,7 @@
 
 - [x] Topic approved by Professor Aiichiro Nakano by email, as reported by the student on November 19.
 - [x] Individual project: extend the AS07 molecular-dynamics viewer with speed colors and a periodic-boundary-aware trail.
-- [x] Official signup sheet checked: **November 30, 2026, row 20, Jiazhen Niu**. This replaces the earlier December 2 preference.
+- [x] Official signup sheet checked: **November 30, 2026, row 20**. This replaces the earlier December 2 preference.
 - [x] Required GitHub repository URL added to the student's existing signup entry; Google Docs displayed Saved to Drive.
 
 The approval email and student ID are not included in the repository. Keep the email in your school mailbox.
@@ -18,8 +18,8 @@ The approval email and student ID are not included in the repository. Keep the e
 
 Repository: [csci596-final-md-visualization](https://github.com/niujiazhen/csci596-final-md-visualization)
 
-- [x] Chrome signed-in access checked; anonymous API access to the public README, speaking script, two-hour guide and three screenshots also verified.
-- [ ] Student: read the Chinese guide, run the program and explain the two features and validation in your own words.
+- [x] Chrome signed-in access checked; anonymous API access to the public README, speaking script, preparation guide and three screenshots also verified.
+- [ ] Student: read the preparation guide, run the program and explain the two features and validation in your own words.
 - [ ] Student: rehearse twice aloud and fit the spoken explanation into about one minute.
 
 Repository readiness and local package checks are recorded in `PRE_PRESENTATION_STATUS.md`. Do not mark remote upload complete until the actual URL and GitHub contents have been verified.

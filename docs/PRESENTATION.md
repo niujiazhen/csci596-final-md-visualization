@@ -1,12 +1,12 @@
 # November 30: one-minute repository presentation
 
-**Presenter:** Jiazhen Niu · **Course:** CSCI 596 · **Date:** November 30, 2026
+**Course:** CSCI 596 · **Date:** November 30, 2026
 
 Use the GitHub repository itself, as required by the assignment. Show the README and its screenshots; do not switch to slides. Topic approval and signup are complete.
 
 ## Spoken script
 
-Hello, I'm Jiazhen Niu. My project makes particle motion easier to understand in our molecular dynamics viewer.
+Hello. My project makes particle motion easier to understand in our molecular dynamics viewer.
 
 The original viewer shows identical colors, so speeds and individual paths are difficult to see.
 
@@ -31,14 +31,7 @@ Open [the presentation section](https://github.com/niujiazhen/csci596-final-md-v
 
 Only scroll downward. Do not open the technical documentation during the one-minute talk. The main comparison now uses two native screenshots at **step 3000**; the archived three-image technical comparison remains at step 1600.
 
-### 中文逐段解释
-
-1. **问题**：原来所有球颜色一样，不容易区分快慢或跟踪个体。
-2. **方法**：左图是统一颜色，右图增加速度着色与白线。蓝慢、红快；白圈标出粒子 0，白线保留最近路径。周期边界处断线，避免误导。
-3. **验证**：与原始程序对照，3,000 步后的全部粒子位置、速度一致，3,001 个能量采样一致。
-4. **结论**：更容易观察运动，同时保持模拟结果。
-
-The 114-word script should take about 55 seconds at 125 words per minute. If necessary, omit “The screenshots compare both features at the same simulation step.” Actual pace should be checked aloud.
+The 111-word script should take about 55 seconds at 125 words per minute. If necessary, omit “The screenshots compare both features at the same simulation step.” Actual pace should be checked aloud.
 
 ## Short answers for questions
 

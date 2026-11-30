@@ -2,7 +2,7 @@
 
 # Particle Speeds and Trajectories in Molecular Dynamics
 
-**Jiazhen Niu · CSCI 596 · Individual project**  
+**CSCI 596 · Individual project**  
 **Presentation: November 30, 2026**
 
 ## 1. Problem — make motion easier to see
@@ -127,9 +127,7 @@ The original eight-field input format is retained, with whitespace-separated val
 ## Documents and attribution
 
 - [Project report](docs/REPORT.md): method, validation, results and limitations.
-- [中文入门与操作指南](docs/START_HERE_ZH.md): understand the project before presenting it.
 - [One-minute presentation](docs/PRESENTATION.md): English outline for showing this repository.
-- [中文汇报练习清单](docs/REHEARSAL_ZH.md): rehearsal steps and checks for November 30.
 - [Pre-presentation status](docs/PRE_PRESENTATION_STATUS.md): completed checks and remaining personal steps.
 - [Submission checklist](docs/SUBMISSION.md): remaining course and submission steps.
 - [Sources and contribution boundaries](docs/SOURCES.md): original course sources, AS07 work and new code.
@@ -140,11 +138,9 @@ This repository contains inherited instructional code, attributed in [Sources](d
 </details>
 
 <details>
-<summary><strong>Presenter notes / 中文讲解与练习</strong></summary>
+<summary><strong>Presenter notes</strong></summary>
 
-- [One-minute English script and Chinese explanation](docs/PRESENTATION.md)
-- [两小时准备清单](docs/TWO_HOUR_PREP_ZH.md)
-- [中文入门指南](docs/START_HERE_ZH.md)
-- [汇报练习清单](docs/REHEARSAL_ZH.md)
+- [One-minute speaking script](docs/PRESENTATION.md)
+- [Two-hour preparation guide](docs/PREPARATION.md)
 
 </details>
