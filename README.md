@@ -2,9 +2,6 @@
 
 # Particle Speeds and Trajectories in Molecular Dynamics
 
-**CSCI 596 · Individual project**  
-**Presentation: November 30, 2026**
-
 ## 1. Problem — make motion easier to see
 
 The original molecular-dynamics viewer uses identical colors. Particle speeds and individual paths are difficult to see.
