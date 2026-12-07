@@ -57,4 +57,4 @@ Potential future extensions include selectable particles, an unwrapped path view
 
 ## Contributions and references
 
-This is an individual Final Project. New work consists of the speed map and legend, selected-particle halo, sampled trajectory and periodic segmentation, controls, read-only data output, verification and documentation. The force model, integrator, sphere geometry and base viewer are inherited. See [SOURCES.md](SOURCES.md) for exact boundaries and course links. Implementation assistance was provided by Codex; the student should understand the code and follow the instructor's policy on assistance and disclosure.
+This is an individual Final Project. New work consists of the speed map and legend, selected-particle halo, sampled trajectory and periodic segmentation, controls, read-only data output, verification and documentation. The force model, integrator, sphere geometry and base viewer are inherited. See [SOURCES.md](SOURCES.md) for attribution and course links.

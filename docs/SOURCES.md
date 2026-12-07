@@ -13,7 +13,9 @@ No third-party code license was found or inferred from these copies. Do not appl
 
 `src/md_visualizer.c` is an extension of the archived AS07 viewer. New features are speed coloring, fixed-scale legend, atom-0 halo, per-integration-step trail sampling, periodic segmentation, feature controls, read-only observation, CSV/state/summary export, headless and screenshot modes, and input/displacement checks. It uses the original integrator directly rather than a rewritten force model.
 
-`src/visualization.h` contains the new speed map and trail helpers. Test drivers, build/run scripts, project report and guides support reproducibility. There are no team collaborators to divide work between. Codex assisted implementation, testing and writing; the student must review the work and comply with the course's assistance policy.
+`src/visualization.h` contains the new speed map and trail helpers. Test drivers, build/run scripts, project report and guides support reproducibility.
+
+Generative AI assisted with implementation, testing, and documentation.
 
 ## Course references
 
