@@ -2,15 +2,17 @@
 
 **Presentation date:** November 30, 2026
 
+This page records preparation before the presentation. See the [submission checklist](SUBMISSION.md) for the current course status.
+
 ## Confirmed
 
 - Instructor approval: student reported receiving approval by email on November 19.
 - Signup independently checked in the official signup document: **November 30, row 20**.
 - Required repository URL appended to the student's existing signup entry; the document displayed **Saved to Drive** after the edit.
 - Implementation: speed colors, fixed legend, marked atom-0 trail, periodic segmentation and controls are present.
-- Numerical checks: rebuilt and rerun successfully on November 19; all 108 final particle states and all 3,001 energy samples match the original reference.
+- Numerical checks: all 108 final particle states and all 3,001 samples of total energy per particle matched the original reference.
 - Teaching materials: English one-minute script, repository navigation, ten short question answers and English rehearsal instructions prepared.
-- Presentation checks: local Markdown links, image sizes/hashes, 111-word script and same-step screenshot data checked by `tests/check_presentation.py`; results in `output/presentation_checks.json`.
+- Presentation checks: local Markdown links, image sizes and hashes, script length and the screenshot run checked by `tests/check_presentation.py`; results in `output/presentation_checks.json`.
 
 ## Remote repository verified
 

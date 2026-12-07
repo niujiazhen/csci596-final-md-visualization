@@ -2,7 +2,7 @@
   "unit_tests": "PASS: speed, fixed colors/clipping, crossings in 3 axes, ring chronology/capacity",
   "controls": "PASS: actual key handler, pause/resume, unchanged paused state/history, C/T toggles, exit",
   "all_particle_final_state": "byte-identical to original integrator reference",
-  "energy_comparison": "all 3001 samples identical to original reference",
+  "energy_comparison": "all 3001 total-energy-per-particle samples identical to original reference",
   "final_state_sha256": "1f60848ae3b7851cdd663b11a13a882dad16de1ae9c4ff99b3241cda962bc978",
   "toggle_combinations": "all four combinations preserve full output",
   "simulation": {

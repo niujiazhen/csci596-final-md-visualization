@@ -26,13 +26,13 @@ def main():
     words = len(script.split())
     assert 100 <= words <= 125, f'Unexpected speech length: {words}'
     images = {}
-    for mode in ('uniform','speed','trail'):
-        raw = (ROOT/f'output/demo_{mode}.png').read_bytes()
-        assert raw[:8] == b'\x89PNG\r\n\x1a\n'
+    for name in ('demo_uniform', 'demo_speed', 'demo_trail', 'presentation_uniform', 'presentation_trail'):
+        raw = (ROOT/f'output/{name}.png').read_bytes()
+        assert raw[:8] == b'\x89PNG\r\n\x1a\n', f'Invalid PNG: {name}'
         width, height = struct.unpack('>II', raw[16:24])
-        assert (width,height) == (1280,720)
-        images[mode] = hashlib.sha256(raw).hexdigest()
-    assert len(set(images.values())) == 3, 'Comparison images are not distinct'
+        assert (width, height) == (1280, 720), f'Unexpected dimensions: {name}'
+        images[name] = hashlib.sha256(raw).hexdigest()
+    assert len(set(images.values())) == len(images), 'Comparison images are not distinct'
     def rows(path):
         with path.open(newline='') as f:
             return list(csv.DictReader(f))
@@ -43,19 +43,13 @@ def main():
     verification = json.loads((ROOT/'output/verification.json').read_text())
     assert verification['simulation']['steps'] == 3000
     assert verification['simulation']['atoms'] == 108
-    readme = (ROOT/'README.md').read_text(encoding='utf-8')
-    assert 'Presentation: November 30, 2026' in readme
-    assert 'Instructor approval of the topic and classroom presentation are still pending' not in readme
     result = {
-        'checked_on_client_date': '2026-11-30',
         'relative_links_checked': checked_links,
         'speech_word_count': words,
         'estimated_seconds_at_125_wpm': round(words/125*60,1),
-        'actual_timed_rehearsal': 'student must complete; not inferred from word count',
         'screenshot_dimensions': [1280,720],
         'screenshot_sha256': images,
         'snapshot_vs_full_run': 'samples 0 through 1600 match',
-        'remote_repository': 'checked separately; local materials do not prove upload',
     }
     (ROOT/'output/presentation_checks.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result,indent=2))

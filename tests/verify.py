@@ -40,7 +40,7 @@ def main():
             assert row['total_per_atom'] == ref['total_per_atom'], 'Energy differs at a step'
             assert all(math.isfinite(float(x)) for x in row.values())
         report['all_particle_final_state'] = 'byte-identical to original integrator reference'
-        report['energy_comparison'] = 'all 3001 samples identical to original reference'
+        report['energy_comparison'] = 'all 3001 total-energy-per-particle samples identical to original reference'
         report['final_state_sha256'] = hashlib.sha256(state.read_bytes()).hexdigest()
         # Every visualization toggle combination must preserve both physics and metrics.
         for flags in [[], ['--no-color'], ['--no-trail'], ['--no-color', '--no-trail']]:

@@ -1,18 +1,17 @@
 {
-  "checked_on_client_date": "2026-11-30",
-  "relative_links_checked": 22,
-  "speech_word_count": 111,
-  "estimated_seconds_at_125_wpm": 53.3,
-  "actual_timed_rehearsal": "student must complete; not inferred from word count",
+  "relative_links_checked": 28,
+  "speech_word_count": 116,
+  "estimated_seconds_at_125_wpm": 55.7,
   "screenshot_dimensions": [
     1280,
     720
   ],
   "screenshot_sha256": {
-    "uniform": "0082652c73a693cb57958c032e29b01b8fd1d225845d7da8a59ef86e5c28c5da",
-    "speed": "d0368f13cbffc8540026c266e60cb41291afd3eaf8a7a6f37b16379f5b4750fa",
-    "trail": "d92d5bdb5bace196bb09ca01d47a80a27b5ab6f7113b87064a9a61ec0aa8977e"
+    "demo_uniform": "0082652c73a693cb57958c032e29b01b8fd1d225845d7da8a59ef86e5c28c5da",
+    "demo_speed": "d0368f13cbffc8540026c266e60cb41291afd3eaf8a7a6f37b16379f5b4750fa",
+    "demo_trail": "d92d5bdb5bace196bb09ca01d47a80a27b5ab6f7113b87064a9a61ec0aa8977e",
+    "presentation_uniform": "72e176e35de72eb4216d6a049f3f4cb69486eda97459423b27a0bbe506af2cd5",
+    "presentation_trail": "7444a61e470204c1543103114417c0958c7462095443e910a32792b64830f82a"
   },
-  "snapshot_vs_full_run": "samples 0 through 1600 match",
-  "remote_repository": "checked separately; local materials do not prove upload"
+  "snapshot_vs_full_run": "samples 0 through 1600 match"
 }

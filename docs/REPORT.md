@@ -29,7 +29,7 @@ Tests are reproduced by building and running `python tests/verify.py`. The indep
 | Check | Observed result |
 | --- | --- |
 | All-particle final state | Final positions and velocities for all 108 atoms are byte-identical to the reference CSV after 3,000 steps |
-| Per-step energy | All 3,001 printed samples, including step 0, match exactly with the same arithmetic order |
+| Per-step total energy per particle | All 3,001 samples, including step 0, match exactly at printed precision |
 | Feature combinations | All four initial color/trail combinations preserve metrics and final state |
 | Colors | Known 0, 2 and 4 speeds and clipping outside the scale pass |
 | Periodic boundary handling | Synthetic forward/backward crossings on each axis are rejected as line segments; ordinary motion connects |
@@ -41,7 +41,7 @@ In the full default run, atom 0 crosses periodic boundaries 34 times. The maximu
 
 The three screenshots below are actual native OpenGL captures at step 1600, not illustrations or independently simulated cases.
 
-![Inherited uniform display](../output/demo_uniform.png)
+![Uniform colors with the trail hidden](../output/demo_uniform.png)
 
 ![Speed-dependent colors](../output/demo_speed.png)
 

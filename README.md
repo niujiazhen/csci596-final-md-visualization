@@ -10,9 +10,9 @@ The original molecular-dynamics viewer uses identical colors. Particle speeds an
 
 **The same simulation state: 108 particles, step 3000. Only the display changes.**
 
-| Original viewer: uniform colors | Extended viewer: speed colors + particle trail |
+| Uniform colors, trail off | Speed colors, trail on |
 | :---: | :---: |
-| ![Original viewer with uniform colors at step 3000](output/presentation_uniform.png) | ![Extended viewer with speed colors and a white particle trail at step 3000](output/presentation_trail.png) |
+| ![Uniform colors and trail off at step 3000](output/presentation_uniform.png) | ![Speed colors and a white particle trail at step 3000](output/presentation_trail.png) |
 
 - **Speed colors:** blue = slower, red = faster. A fixed 0–4 scale keeps color meaning consistent; speeds above 4 are red. Color represents speed, not individual temperature.
 - **White trail:** the halo marks atom 0; the white line shows its most recent 1,000 sampled positions.
@@ -23,7 +23,7 @@ The original molecular-dynamics viewer uses identical colors. Particle speeds an
 | Check against the original simulation | Result |
 | --- | --- |
 | Positions and velocities of all **108 particles**, after **3,000 steps** | **Identical final-state output** |
-| All **3,001 energy samples**, including the initial state | **Identical output** |
+| All **3,001 total-energy-per-particle samples**, including the initial state | **Identical output** |
 
 These results apply to the supplied default case. [Verification data](output/verification.json) · [Full report](docs/REPORT.md)
 
@@ -80,7 +80,7 @@ python -m pip install Pillow
 python tests/make_screenshots.py
 ```
 
-Verification results are stored in [output/verification.json](output/verification.json). The checked default case has 108 particles and 3,000 integration steps. All-particle final position/velocity CSV is byte-identical to an independent driver of the preserved original integrator. All 3,001 per-step energy samples match. The actual control handler and simulation tick pass pause/resume and feature-toggle tests. Synthetic crossings in both directions on all three axes pass.
+Verification results are stored in [output/verification.json](output/verification.json). The checked default case has 108 particles and 3,000 integration steps. All-particle final position/velocity CSV is byte-identical to an independent driver of the preserved original integrator. All 3,001 samples of total energy per particle match. The actual control handler and simulation tick pass pause/resume and feature-toggle tests. Synthetic crossings in both directions on all three axes pass.
 
 The default run detected **34 boundary crossings** for atom 0 over the complete simulation. The trail retains at most 1,000 samples. Maximum observed displacement per axis was **0.00610 times half the corresponding box length**, below the half-box assumption used to identify boundary crossings. The maximum absolute total-energy drift per atom was **0.000909221** (about **0.0237%** of the absolute initial energy).
 
@@ -125,7 +125,7 @@ The original eight-field input format is retained, with whitespace-separated val
 
 - [Project report](docs/REPORT.md): method, validation, results and limitations.
 - [One-minute presentation](docs/PRESENTATION.md): English outline for showing this repository.
-- [Pre-presentation status](docs/PRE_PRESENTATION_STATUS.md): completed checks and remaining personal steps.
+- [Pre-presentation status](docs/PRE_PRESENTATION_STATUS.md): preparation and publication record.
 - [Submission checklist](docs/SUBMISSION.md): remaining course and submission steps.
 - [Sources and contribution boundaries](docs/SOURCES.md): original course sources, AS07 work and new code.
 

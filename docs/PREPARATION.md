@@ -19,7 +19,7 @@ The talk is a one-minute, high-level explanation using the GitHub repository. Th
 - Colors encode instantaneous speed, not individual temperature. Blue is slower and red is faster; the fixed scale saturates at 4.
 - The white halo marks atom 0. Its trail contains the most recent 1,000 sampled positions.
 - Periodic boundaries connect opposite box faces. Split wrapped paths at crossings to avoid misleading lines through the box.
-- In the supplied default case, all 108 final particle states match the original simulation after 3,000 steps, and all 3,001 energy samples match.
+- In the supplied default case, all 108 final particle states match the original simulation after 3,000 steps, and all 3,001 samples of total energy per particle match.
 - The force model, integrator and base viewer are inherited. The additions are visualization, observation and verification, not a new force model or a measured speedup.
 
 ## On the day

@@ -14,7 +14,7 @@ I added a fixed speed color scale, from blue to red, and a recent path for one h
 
 The screenshots compare both features at the same simulation step.
 
-To check correctness, I compared the extended program with the original simulation. After three thousand steps, all particle positions and velocities match, and all energy samples match too.
+To check correctness, I compared the extended program with the original simulation. After three thousand steps, all particle positions and velocities match, and the total energy per particle matches at every sampled step.
 
 The result is a clearer visualization without changing the simulated motion.
 
@@ -31,7 +31,7 @@ Open [the presentation section](https://github.com/niujiazhen/csci596-final-md-v
 
 Only scroll downward. Do not open the technical documentation during the one-minute talk. The main comparison now uses two native screenshots at **step 3000**; the archived three-image technical comparison remains at step 1600.
 
-The 111-word script should take about 55 seconds at 125 words per minute. If necessary, omit “The screenshots compare both features at the same simulation step.” Actual pace should be checked aloud.
+The 116-word script should take about 56 seconds at 125 words per minute. If necessary, omit “The screenshots compare both features at the same simulation step.” Actual pace should be checked aloud.
 
 ## Short answers for questions
 
@@ -43,7 +43,7 @@ The 111-word script should take about 55 seconds at 125 words per minute. If nec
 | Why does the trajectory have gaps? | A particle crossing one periodic face reappears on the other. Connecting those displayed positions would draw a false long line. |
 | Why is the half-box test valid? | Samples are one integration step apart, and the program checks that true per-step displacement is below half a box length on every axis. |
 | Why only one particle and 1,000 points? | It keeps the view readable and bounds storage. It shows recent history, not a diffusion measurement. |
-| How was correctness checked? | Final positions and velocities of all 108 particles match an independent driver of the original integrator after 3,000 steps. All 3,001 energy samples also match. |
-| Are the three screenshots different simulations? | No, they are native OpenGL captures of the same step, 3000, with different display settings. The technical documentation also retains a step-1600 comparison. |
+| How was correctness checked? | Final positions and velocities of all 108 particles match an independent driver of the original integrator after 3,000 steps. All 3,001 samples of total energy per particle also match. |
+| How were the comparison screenshots made? | The two homepage images are native OpenGL captures of step 3,000, with different display settings. The technical documentation shows a separate three-image comparison at step 1,600. |
 | Is this faster? | No speedup is claimed. The contribution is visualization and validated observation. |
-| What remains before the final deadline? | Incorporate presentation feedback, finalize the repository, and submit its URL by December 11. |
+| What remains before the final deadline? | Submit the final repository URL to Brightspace by December 11. |
